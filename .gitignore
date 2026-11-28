@@ -1,0 +1,24 @@
+
+# Python environment
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# User data
+data/uploads/*
+data/processed/*
+data/inventory.db
+
+# ML models
+models/saved_models/*
+
+# Keep required folders in Git
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!models/saved_models/.gitkeep
+.DS_Store

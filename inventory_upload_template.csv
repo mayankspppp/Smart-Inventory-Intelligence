@@ -1,0 +1,19 @@
+Product_ID,Product_Name,Category,Current_Stock,Unit_Cost,Lead_Time_Days
+P001,Wireless Mouse,Electronics,320,450,5
+P002,Mechanical Keyboard,Electronics,180,1800,7
+P003,USB-C Cable,Electronics,500,120,4
+P004,Laptop Stand,Electronics,140,650,8
+P005,Bluetooth Speaker,Electronics,210,950,6
+P006,Notebook A5,Stationery,600,35,3
+P007,Ball Pen Pack,Stationery,800,55,3
+P008,Office Folder,Stationery,450,40,4
+P009,Printer Paper Ream,Stationery,380,210,5
+P010,Desk Organizer,Stationery,160,320,6
+P011,Water Bottle,Home,260,180,5
+P012,Storage Box,Home,190,290,7
+P013,LED Bulb,Home,420,95,4
+P014,Kitchen Scale,Home,110,720,9
+P015,Yoga Mat,Fitness,170,380,6
+P016,Resistance Bands,Fitness,240,150,5
+P017,Protein Shaker,Fitness,300,130,4
+P018,Skipping Rope,Fitness,200,100,5
